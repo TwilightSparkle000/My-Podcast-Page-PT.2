@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chic Teen Talk - French Fashion Prototype</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white; 
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            margin: 20px auto;
+        }
+
+        header {
+            background-color: #8A2BE2;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        header h1 {
+            margin: 0;
+        }
+
+        .button {
+            display: block;
+            background-color: #8A2BE2;
+            color: white;
+            padding: 12px;
+            border-radius: 4px;
+            text-align: center;
+            margin: 15px 0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #6a19b2; 
+        }
+
+        .episode-card {
+            background-color: #fff;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-left: 5px solid #8A2BE2; 
+            box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .episode-card h3 {
+            color: #8A2BE2;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Chic Teen Talk 🇫🇷</h1>
+    </header>
+
+    <main class="container">
+        
+        <h2>Your Guide to Effortless French Style</h2>
+                    
+        <p>This is your weekly dose of *très chic* tips, straight from Paris to your closet. Learn how to master the basics and keep it simple!</p>
+        
+        <a href="#" class="button">Listen to the Latest</a>
+
+        <section>
+            <h2>Episodes List</h2>
+            
+            <div class="episode-card">
+                <h3>Episode 01: The Secret of the Striped Shirt</h3>
+                <p>Date: Nov 2025 | Topic: Essential pieces for the French wardrobe.</p>
+            </div>
+
+            <div class="episode-card">
+                <h3>Episode 02: Jeans and Blazers: The Teen Uniform</h3>
+                <p>Date: Nov 2025 | Topic: Simple and chic daily outfits.</p>
+            </div>
+            
+            <div class="episode-card">
+                <h3>Episode 03: Minimal Makeup & Effortless Hair</h3>
+                <p>Date: Nov 2025 | Topic: Parisian beauty routines.</p>
+            </div>
+            
+        </section>
+
+    </main>
+
+    <footer>
+        <div style="text-align: center; padding: 10px; background-color: #333; color: white;">
+            &copy; 2025 Chic Teen Talk. *C'est la vie!*
+        </div>
+    </footer>
+
+</body>
+</html>
